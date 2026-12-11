@@ -1,6 +1,6 @@
 module go.schlittermann.de/heiko/cert-proxy
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/stretchr/testify v1.12.1
